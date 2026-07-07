@@ -1,0 +1,19 @@
+# Normalize line endings to LF so diffs do not show ^M (no CRLF).
+* text=auto eol=lf
+
+# Explicitly declare text files.
+*.php text
+*.js text
+*.css text
+*.json text
+*.md text
+*.txt text
+
+# Binary files: do not touch line endings.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary

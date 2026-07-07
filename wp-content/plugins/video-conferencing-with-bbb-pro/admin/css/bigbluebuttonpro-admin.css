@@ -1,0 +1,16 @@
+/**
+ * All of the CSS for your admin-specific functionality should be
+ * included in this file.
+ */
+.bbb-pro-logo {
+    max-height: 60px;
+    max-width: 200px;
+}
+
+.bbb-row .dashicons-visibility {
+    cursor: pointer;
+}
+
+#bbb_pro_license_key {
+    width: 27vw;
+}

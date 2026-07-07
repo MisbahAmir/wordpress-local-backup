@@ -1,0 +1,20 @@
+
+# WP Core (agar sirf custom theme/plugin push karna hai to yeh rehne dein)
+wp-admin/
+wp-includes/
+
+# Config file - sensitive data (DB password waghera)
+wp-config.php
+
+# Uploads - size bara hota hai
+wp-content/uploads/
+
+# Cache & logs
+wp-content/cache/
+*.log
+
+# System junk
+.DS_Store
+wp-content/node-v24.13.1-linux-x64/
+wp-content/node-v24.13.1-linux-x64.zip
+wp-content/ai1wm-backups/

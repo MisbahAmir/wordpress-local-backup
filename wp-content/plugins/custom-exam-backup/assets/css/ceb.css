@@ -1,0 +1,568 @@
+
+:root {
+	--ceb-accent: var(--wp--preset--color--primary, #f65637);
+}
+
+
+.ceb-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+	font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.is-hidden {
+	display: none;
+}
+
+.ceb-modal-overlay {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.6);
+}
+
+.ceb-modal-content {
+	background: #ffffff;
+	max-width: 720px;
+	width: 100%;
+	margin: 4% auto;
+	padding: 24px 24px 24px;
+	border-radius: 12px;
+	position: relative;
+	z-index: 2;
+	max-height: calc(100vh - 80px);
+	max-width: min(720px, 100vw - 80px);
+	overflow-y: auto;
+}
+
+
+.ceb-close {
+	position: absolute;
+	right: 18px;
+	top: 16px;
+	font-size: 22px;
+	background: none;
+	border: none;
+	cursor: pointer;
+	color: #374151;
+}
+
+.ceb-title {
+	font-size: 15px;
+	font-weight: 600;
+	margin-bottom: 8px;
+	color: #111827;
+	text-align: center;
+}
+
+
+
+#ceb-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+}
+
+#ceb-modal.is-loading {
+	pointer-events: none;
+}
+
+#ceb-modal.is-loading .ceb-modal-content {
+	opacity: 0.85;
+}
+
+/* Loader overlay */
+.ceb-loader {
+	position: absolute;
+	inset: 0;
+	background: rgba(255, 255, 255, 0.75);
+	display: none;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	z-index: 5;
+}
+
+.ceb-loader p {
+	font-size: 17px;
+	font-weight: 800;
+	color: #111827;
+	letter-spacing: 0.2px;
+	margin-top: 6px;
+}
+
+/* Show loader only when loading */
+#ceb-modal.is-loading .ceb-loader {
+	display: flex;
+}
+
+/* Spinner */
+.ceb-spinner {
+	width: 48px;
+	height: 48px;
+	border: 4px solid #eee;
+	border-top: 4px solid var(--ceb-accent);
+	border-width: 4px;
+	border-radius: 50%;
+	animation: spin 1s linear infinite;
+	margin-bottom: 12px;
+}
+
+@keyframes spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+
+.ceb-section {
+	padding-bottom: 15px;
+	margin-bottom: 15px;
+	border-bottom: 1px solid #e2e7ed;
+}
+
+.ceb-section:last-child {
+	border-bottom: none;
+	margin-bottom: 0;
+}
+
+.ceb-label {
+	display: block;
+	font-size: 15px;
+	font-weight: 600;
+	color: #000000;
+	margin-bottom: 15px;
+}
+
+
+.ceb-switch-group {
+	display: flex;
+    column-gap: 28px;
+    flex-wrap: wrap;
+}
+
+.ceb-switch {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer;
+	margin-bottom: 4px !important;
+}
+
+.ceb-switch-label {
+	font-size: 14px;
+	font-weight: 500;
+	color: #111827;
+}
+
+
+.ceb-switch input {
+	display: none;
+}
+
+
+.ceb-slider {
+	position: relative;
+	width: 38px;
+	height: 22px;
+	background: #e5e7eb;
+	border-radius: 999px;
+	transition: background 0.2s ease;
+}
+
+/* Knob */
+.ceb-slider::before {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 16px;
+	height: 16px;
+	background: #ffffff;
+	border-radius: 50%;
+	transition: transform 0.2s ease;
+}
+
+/* Hide Continue button only on custom exam URLs */
+a[href*="/custom-exams-user-"][id="quiz_continue_link"] {
+    display: none !important;
+}
+
+/* Hide Restart button on custom exams */
+body:has(a[href*="/custom-exams-user-"]) .wpProQuiz_button[name="restartQuiz"] {
+    display: none !important;
+}
+
+/* ON state */
+.ceb-switch input:checked+.ceb-slider {
+	background: var(--ceb-accent) !important;
+	;
+}
+
+.ceb-switch input:checked+.ceb-slider::before {
+	transform: translateX(16px);
+}
+a[href*="/lessons/generated-exams"] .ld-lesson-title {
+    pointer-events: none !important;
+
+
+}
+
+input.ceb-input.ceb-time-limit {
+    border: 1px solid #e2e7ed;
+    border-radius: 5px;
+}
+
+.ceb-checkbox-group {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+}
+
+/* Error state for input */
+.ceb-input-error {
+    border-color: #dc2626 !important;
+    background-color: #fef2f2 !important;
+}
+
+.ceb-input-error:focus {
+    outline-color: #dc2626 !important;
+}
+
+.ceb-error-message {
+    animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.ceb-checkbox-group label,
+.ceb-category label {
+	display: inline-flex;
+	align-items: center;
+	font-size: 14px;
+	color: #1f2937;
+	cursor: pointer;
+	margin-bottom: 0px !important;
+}
+
+.ceb-checkbox-group label.disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.ceb-checkbox-group input[type="checkbox"],
+.ceb-category input[type="checkbox"] {
+	appearance: none;
+	width: 16px;
+	height: 16px;
+	border: 1.5px solid #cbd5e1;
+	border-radius: 4px;
+	margin-right: 6px;
+	position: relative;
+	cursor: pointer;
+}
+
+.ceb-category {
+	max-height: 300px;
+	overflow-y: auto;
+	border: 1px solid #e2e7ed;
+	border-radius: 5px;
+	padding: 10px;
+	margin: 10px 0;
+}
+
+.ceb-checkbox-group input[type="checkbox"]:checked,
+.ceb-category input[type="checkbox"]:checked {
+	background: var(--ceb-accent);
+	border-color: var(--ceb-accent);
+}
+
+.ceb-checkbox-group input[type="checkbox"]:checked::after,
+.ceb-category input[type="checkbox"]:checked::after {
+	content: "";
+	position: absolute;
+	left: 4px;
+	top: 1px;
+	width: 4px;
+	height: 8px;
+	border: solid #ffffff;
+	border-width: 0 2px 2px 0;
+	transform: rotate(45deg);
+}
+
+
+.ceb-count.is-loading {
+	position: relative;
+	color: transparent;
+}
+
+.ceb-count.is-loading::after {
+	content: '';
+	width: 14px;
+	height: 14px;
+	border: 2px solid #ddd;
+	border-top-color: #ff5a3c;
+	border-radius: 50%;
+	animation: ceb-spin 0.8s linear infinite;
+	position: absolute;
+	top: 1px;
+	left: 1px;
+
+}
+
+@keyframes ceb-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* ================================
+	COUNTS
+================================ */
+.count {
+	margin-left: 4px;
+	font-weight: 600;
+}
+
+.count.red {
+	color: #ef4444;
+}
+
+.count.orange {
+	color: #f59e0b;
+}
+
+.count.green {
+	color: #22c55e;
+}
+
+/* ================================
+	CATEGORY GRID
+================================ */
+/* .ceb-category-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 16px;
+} */
+
+.ceb-category strong {
+	display: block;
+	font-size: 14px;
+	font-weight: 600;
+	margin-bottom: 6px;
+	color: #111827;
+}
+
+.ceb-category label {
+	margin-top: 6px;
+	line-height: 10px;
+}
+
+/* ================================
+	NUMBER INPUT
+================================ */
+.ceb-input {
+	width: 71px;
+	height: 25px;
+	border-radius: 6px;
+	border: 1px solid #cbd5e1;
+	padding: 4px 8px;
+	font-size: 14px;
+	color: #111827;
+}
+
+.ceb-input:focus {
+	outline: none;
+	border-color: #6366f1;
+}
+
+/* ================================
+	HELPER TEXT
+================================ */
+.ceb-helper {
+	display: block;
+	margin-top: 6px;
+	font-size: 13px;
+	color: #6b7280;
+}
+
+/* ================================
+	FOOTER / CTA
+================================ */
+.ceb-footer {
+	margin-top: 26px;
+}
+
+/* Use theme button color */
+.ceb-start {
+	width: 100%;
+	padding: 14px;
+	background-color: var(--ceb-accent) !important;
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	font-size: 15px;
+	font-weight: 500;
+	cursor: pointer;
+	opacity: 1;
+	visibility: visible;
+	transition: filter 0.2s ease;
+}
+
+.ceb-start:hover {
+	filter: brightness(0.92);
+}
+
+/* CLOSE BUTTON */
+.ceb-close {
+	position: absolute;
+	right: 18px;
+	top: 16px;
+	width: 26px;
+	height: 26px;
+	border-radius: 6px;
+	background-color: var(--ceb-accent) !important;
+	color: #fff;
+	border: none;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 20px;
+	opacity: 1;
+	visibility: visible;
+	transition: filter 0.2s ease;
+}
+
+.ceb-close:hover {
+	filter: brightness(0.9);
+}
+
+/* FIX category label spacing */
+.ceb-category label {
+	line-height: 1.4;
+}
+
+/* Clean category row layout */
+.ceb-category-list label {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+}
+
+/* Checkbox alignment */
+.ceb-category-list input[type="checkbox"] {
+	margin-top: 2px;
+	flex-shrink: 0;
+}
+
+/* Category name wrapping */
+.ceb-category-list label span:not(.count) {
+	word-break: break-word;
+}
+
+/* Count aligned to right */
+.ceb-category-list .count {
+	margin-left: auto;
+	white-space: nowrap;
+	font-weight: 600;
+	color: #1f2937;
+}
+
+.sec-noq input.ceb-question-count {
+	border: 1px solid #e2e7ed ;
+	border-radius: 5px ;
+	padding: .5rem 1rem;
+	transition: all .3s;
+	width: 100%;
+}
+
+.ceb-sub-title {
+	font-size: 16px;
+	text-align: center;
+	line-height: 1.3;
+	margin-bottom: 25px;
+}
+
+.my-custom-tooltip {
+	margin-left: 5px;
+	font-size: 1.1em;
+	width: 1.1em;
+	height: 1.1em;
+	vertical-align: middle;
+	color: #666;
+}
+
+.tippy-box p {
+	margin-bottom: 0 !important;
+	font-size: 13px;
+}
+
+.tippy-box p+p {
+	margin-top: 5px;
+}
+
+.extra-info p {
+	margin-bottom: 5px;
+	font-size: 14px;
+	line-height: 1.3;
+}
+
+.sec-noq .ceb-label {
+	margin-bottom: 5px;
+}
+
+
+
+.ceb-question-list {
+	max-height: 220px;
+	overflow-y: auto;
+	border: 1px solid #e2e7ed;
+	border-radius: 6px;
+	padding: 8px;
+	background: #fff;
+}
+
+.ceb-question-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 6px;
+	border-bottom: 1px solid #f1f5f9;
+}
+
+.ceb-question-row:last-child {
+	border-bottom: 0;
+}
+
+.ceb-question-main {
+	font-size: 13px;
+	color: #111827;
+	line-height: 1.3;
+}
+
+.ceb-question-list-empty {
+	margin: 8px;
+	font-size: 13px;
+	color: #6b7280;
+}
+
+.ceb-clone-question {
+	background: #111827;
+	color: #fff;
+	border: 0;
+	border-radius: 4px;
+	padding: 6px 8px;
+	font-size: 12px;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.ceb-clone-question:disabled {
+	opacity: 0.65;
+	cursor: not-allowed;
+}

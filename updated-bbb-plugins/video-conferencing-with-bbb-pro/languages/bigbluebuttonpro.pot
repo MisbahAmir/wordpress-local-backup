@@ -1,0 +1,625 @@
+# Copyright (C) 2026 eLearning evolve
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Virtual Classroom for WordPress Pro 5.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/video-conferencing-with-bbb-pro\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-02-10T06:27:43+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.9.0\n"
+"X-Domain: bigbluebuttonpro\n"
+
+#. Plugin Name of the plugin
+msgid "Virtual Classroom for WordPress Pro"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://elearningevolve.com/products/wp-virtual-classroom/"
+msgstr ""
+
+#. Description of the plugin
+msgid "Turns your WordPress site into an interactive Virtual Classroom using BigBlueButton"
+msgstr ""
+
+#. Author of the plugin
+msgid "eLearning evolve"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://elearningevolve.com"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:206
+#: admin/class-bigbluebuttonpro-admin.php:223
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:36
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:130
+msgid "Start Time"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:207
+msgid "Pre-upload presentation (overrides Settings -> Room Config presentation link)"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:210
+msgid "Room Limit (overrides Settings -> Room Config Room limit)"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:211
+msgid "Shortcode with Room Limit"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:241
+msgid "Presentation PDF link"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:242
+#: admin/partials/bigbluebuttonpro-admin-settings.php:147
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:67
+msgid "Place an uploaded PDF file link e.g.:"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:243
+#: admin/partials/bigbluebuttonpro-admin-settings.php:149
+#: admin/partials/bigbluebuttonpro-admin-settings.php:150
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:68
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:69
+msgid "https://pdfobject.com/pdf/sample.pdf"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:260
+#: admin/partials/bigbluebuttonpro-admin-settings.php:107
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:59
+msgid "Room Limit"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:261
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:61
+msgid "Set a max participant room limit for this particular room e.g: 10"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:278
+msgid "BBB Room shortcode with a set room limit. The limit set in the shortcode takes precedence over global & room level limit."
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:279
+msgid "Replace the sample room_limit=50 with your preferred limit value or leave empty to apply the room level limit."
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:360
+msgid "Room UI"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:368
+msgid "Room Config"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:376
+msgid "Nextcloud"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:391
+#: admin/partials/bigbluebuttonpro-admin-settings.php:210
+msgid "Join Here"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:392
+#: admin/partials/bigbluebuttonpro-admin-settings.php:177
+#: public/class-bigbluebuttonpro-public.php:695
+msgid "Join Fullscreen"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:394
+msgid "Welcome to <b>%%CONFNAME%%</b>!"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:395
+msgid "Thank you for attending this meeting!"
+msgstr ""
+
+#: admin/class-bigbluebuttonpro-admin.php:558
+msgid "Welcome to %%CONFNAME%%!"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-metabox.php:8
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:56
+msgid "Leave this field empty or clear values if the Room should not have a fixed start time"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-metabox.php:9
+msgid "The timezone is picked from"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-metabox.php:10
+msgid "Settings -> General -> Timezone"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:27
+msgid "License Key"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:31
+msgid "Show License Key"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:39
+msgid "active"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:40
+msgid "Deactivate"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:44
+msgid "Activate"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:51
+msgid "Frontend Moderator Login"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:57
+msgid "BBB Moderators can login from this page to manage their rooms"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:66
+msgid "Room Join Options"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:81
+msgid "Set your customized options offered by BBB on room join as per the shown sytax."
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:82
+msgid "View All Join Parameters"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:87
+msgid "Room Create Options"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:101
+msgid "Set your customized options offered by BBB on room create as per the shown sytax."
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:102
+msgid "View All Create Parameters"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:116
+msgid "Set the max no.of users allowed to join the room at the same time, leave empty for default."
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:122
+msgid "Meeting End Redirect"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:125
+msgid "https://{your_site}.com/{meeting_end_page}"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:131
+msgid "Redirect to a different page on room meeting end. Leave empty for default i.e: redirect to the same room page"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:132
+msgid "Leave empty for default action i.e: redirect to the same room page"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:138
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:64
+msgid "Pre-upload presentation"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:157
+msgid "Remove Access code for Non Logged-in user"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:161
+#: admin/partials/bigbluebuttonpro-admin-settings.php:181
+#: admin/partials/bigbluebuttonpro-admin-settings.php:214
+#: admin/partials/bigbluebuttonpro-admin-settings.php:247
+#: admin/partials/bigbluebuttonpro-admin-settings.php:265
+msgid "No"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:162
+#: admin/partials/bigbluebuttonpro-admin-settings.php:182
+#: admin/partials/bigbluebuttonpro-admin-settings.php:215
+#: admin/partials/bigbluebuttonpro-admin-settings.php:248
+#: admin/partials/bigbluebuttonpro-admin-settings.php:266
+msgid "yes"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:169
+msgid "Choose whether to remove the access code field for users that are not logged-in. Displays the field by default"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:172
+msgid "Note:"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:172
+msgid "To apply the changes please end active meetings and start the Room again!"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:189
+msgid "Enable to show Join Fullscreen button on Room join page"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:195
+msgid "Join Fullscreen Button Text"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:204
+msgid "Add your own text on Join Fullscreen button"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:222
+msgid "Enable to show Join Here button on Room join page"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:228
+msgid "Join Here Button Text"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:237
+msgid "Add your own text on Join Here button"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:243
+msgid "Recording Fullscreen"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:255
+msgid "Enable to show room recordings in Fullscreen mode"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:261
+msgid "Hide Presentation"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:273
+msgid "Hides the presentation from the room and show only when user clicks Restore presentation"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:278
+msgid "Logo"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:290
+msgid "This logo will be displayed in Room window -> User list"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:295
+msgid "Room Background Color"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:304
+msgid "Customize the background color of the BBB room."
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:309
+msgid "Welcome Message"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:324
+msgid "This message will be displayed in BBB Room window -> Public Chat"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:330
+msgid "Custom CSS"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:339
+msgid "Custom CSS added here will be included inside the BBB room"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:340
+msgid "E.g. To hide the share screen button in the room use:"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:346
+msgid "Thankyou Message"
+msgstr ""
+
+#: admin/partials/bigbluebuttonpro-admin-settings.php:361
+msgid "This message will be displayed when the user leaves the Room window"
+msgstr ""
+
+#: includes/class-bigbluebuttonpro-activator.php:41
+#: includes/class-bigbluebuttonpro-activator.php:42
+msgid "BBB Moderator Login"
+msgstr ""
+
+#: includes/class-bigbluebuttonpro-activator.php:54
+#: includes/class-bigbluebuttonpro-activator.php:55
+msgid "BBB Rooms Manage"
+msgstr ""
+
+#: includes/class-bigbluebuttonpro-helper.php:230
+#: public/class-bigbluebuttonpro-public.php:250
+msgid "Not allowed to edit other moderators room"
+msgstr ""
+
+#: public/class-bigbluebuttonpro-public.php:221
+msgid "You are not allowed to edit BBB Rooms, contact the administrator for this permission."
+msgstr ""
+
+#: public/class-bigbluebuttonpro-public.php:236
+msgid "This is not a valid BBB Room"
+msgstr ""
+
+#: public/class-bigbluebuttonpro-public.php:335
+#: public/class-bigbluebuttonpro-public.php:432
+msgid "You are not allowed to add BBB rooms."
+msgstr ""
+
+#: public/class-bigbluebuttonpro-public.php:449
+#: public/partials/bigbluebuttonpro-public-mod-login.php:10
+msgid "Moderator Login"
+msgstr ""
+
+#: public/class-bigbluebuttonpro-public.php:505
+msgid "Insufficient permission to edit rooms"
+msgstr ""
+
+#: public/class-bigbluebuttonpro-public.php:581
+msgid "Thank you for attending"
+msgstr ""
+
+#: public/class-bigbluebuttonpro-public.php:585
+msgid "Back to Room"
+msgstr ""
+
+#: public/class-bigbluebuttonpro-public.php:699
+msgid "Start Fullscreen"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-countdown.php:2
+msgid "Starting in"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-countdown.php:5
+#: public/partials/bigbluebuttonpro-public-countdown.php:6
+msgid "days"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-countdown.php:5
+msgid "day"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-countdown.php:12
+#: public/partials/bigbluebuttonpro-public-countdown.php:13
+msgid "hours"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-countdown.php:12
+msgid "hour"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-countdown.php:19
+#: public/partials/bigbluebuttonpro-public-countdown.php:20
+msgid "minutes"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-countdown.php:19
+msgid "minute"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-countdown.php:26
+#: public/partials/bigbluebuttonpro-public-countdown.php:27
+msgid "seconds"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-countdown.php:26
+msgid "second"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:11
+msgid "Error:"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:17
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:13
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:18
+msgid "Success:"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:18
+msgid "Changes saved!"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:30
+msgid "Title"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:31
+msgid "Enter Title"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:34
+msgid "Content"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:40
+msgid "Moderator Access Code"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:41
+msgid "Enter Moderator Access Code"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:47
+msgid "Viewer Access Code"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:48
+msgid "Enter Viewer Access Code"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:54
+msgid "Start time"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:55
+msgid "Enter Start Time"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:60
+msgid "Enter Room Limit"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:65
+msgid "Enter Pre-upload Presentation Link"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-edit-module.php:89
+msgid "Save Changes"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-header-module.php:8
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:9
+msgid "BBB Rooms"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-header-module.php:13
+msgid "Add New Room"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-login.php:25
+#: public/partials/bigbluebuttonpro-public-mod-login.php:26
+msgid "Username or Email"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-login.php:29
+#: public/partials/bigbluebuttonpro-public-mod-login.php:30
+msgid "Password"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-login.php:35
+msgid "Remember me"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-login.php:38
+msgid "LOGIN"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-login.php:40
+msgid "Forgot password?"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:14
+msgid "Room Added!"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:19
+msgid "Room Edited!"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:30
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:124
+msgid "Name"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:31
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:125
+msgid "Author"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:32
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:126
+msgid "Invite"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:33
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:127
+msgid "Shortcode"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:34
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:128
+msgid "Moderator Code"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:35
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:129
+msgid "User Code"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:37
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:131
+msgid "Action"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:38
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:132
+msgid "Manage"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:39
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:133
+msgid "Recordings"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:54
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:108
+msgid "Manage Room"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:67
+#: public/bigbluebuttonpro-public.js:56
+#: public/js/bigbluebuttonpro-public.js:57
+msgid "Copy Invite URL"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:69
+msgid "Copy"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:75
+#: public/js/bigbluebuttonpro-public.js:71
+msgid "Click to Copy Shortcode"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:100
+msgid "N/A"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:104
+msgid "Start Meeting"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:105
+msgid "Start"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:113
+msgid "View Recordings"
+msgstr ""
+
+#: public/partials/bigbluebuttonpro-public-mod-manage-module.php:119
+msgid "There are no rooms found"
+msgstr ""
+
+#: video-conferencing-with-bbb-pro.php:72
+msgid "<strong>Virtual Classroom for WordPress:</strong> Please review the new %1$s requirement before you start any of your BBB Rooms."
+msgstr ""
+
+#: video-conferencing-with-bbb-pro.php:141
+msgid "Video Conferencing with BBB"
+msgstr ""
+
+#: video-conferencing-with-bbb-pro.php:145
+msgid "%1$s requires %2$s to be activated. Please first install and activate it."
+msgstr ""
+
+#: public/bigbluebuttonpro-public.js:50
+#: public/js/bigbluebuttonpro-public.js:51
+#: public/js/bigbluebuttonpro-public.js:65
+msgid "Copied:"
+msgstr ""

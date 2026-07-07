@@ -1,0 +1,70 @@
+# Ignore everything except wp-content/plugins
+/*
+
+# But include wp-content/plugins
+!wp-content/
+wp-content/*
+!wp-content/plugins/
+
+# Index ALL plugins in wp-content/plugins (no manual allow list)
+# Any plugin folder or file in plugins/ is indexed automatically.
+
+# GLOBAL EXCLUSIONS - Exclude venv directories ANYWHERE (highest priority)
+**/venv/
+**/venv/**
+**/__pycache__/
+**/__pycache__/**
+**/.pytest_cache/
+**/.pytest_cache/**
+
+# Within plugins, exclude unnecessary files and large dirs
+wp-content/plugins/**/node_modules/
+wp-content/plugins/**/vendor/
+wp-content/plugins/**/.git/
+wp-content/plugins/**/build/
+wp-content/plugins/**/dist/
+wp-content/plugins/**/compiled/
+wp-content/plugins/**/.cache/
+wp-content/plugins/**/cache/
+wp-content/plugins/**/*.log
+wp-content/plugins/**/.env
+wp-content/plugins/**/.DS_Store
+wp-content/plugins/**/Thumbs.db
+wp-content/plugins/**/package-lock.json
+wp-content/plugins/**/yarn.lock
+wp-content/plugins/**/composer.lock
+wp-content/plugins/**/*.min.js
+wp-content/plugins/**/*.min.css
+wp-content/plugins/**/*.map
+wp-content/plugins/**/.gitignore
+wp-content/plugins/**/.gitattributes
+
+# Exclude large plugin subdirectories
+wp-content/plugins/**/assets/dist/
+wp-content/plugins/**/assets/build/
+wp-content/plugins/**/assets/vendor/
+wp-content/plugins/**/assets/node_modules/
+wp-content/plugins/**/src/assets/vendor/
+wp-content/plugins/**/src/assets/node_modules/
+wp-content/plugins/**/includes/vendor/
+wp-content/plugins/**/includes/node_modules/
+wp-content/plugins/**/admin/js/vendor/
+wp-content/plugins/**/admin/css/vendor/
+wp-content/plugins/**/js/vendor/
+wp-content/plugins/**/css/vendor/
+wp-content/plugins/**/lib/vendor/
+wp-content/plugins/**/libs/vendor/
+wp-content/plugins/**/scripts/vendor/
+wp-content/plugins/**/classes/admin/install-automator/vendor/
+
+# Exclude cache and temporary directories
+wp-content/cache/
+wp-content/et-cache/
+wp-content/webtoffee_import/
+wp-content/sp-resources/
+wp-content/languages/
+
+# Exclude large microservice directory
+pdf-to-quiz-microservice/backend/venv/
+pdf-to-quiz-microservice/logs/
+pdf-to-quiz-microservice/backend/__pycache__/

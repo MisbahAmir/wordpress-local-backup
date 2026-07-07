@@ -1,0 +1,382 @@
+# Custom terminology for Jewish School Leadership (local Canvas)
+# Modules → Mentor Materials | Quizzes → Fellow Workbooks | Files → Artifacts
+# Avoid the word "quiz" everywhere — use Fellow Workbook(s) instead.
+# Set root account default_locale to "en-x-custom" (Admin > Settings > Default language).
+# Use English for moment.js and JS translations (no moment/locale/en-x-custom or en-x-custom.json).
+en-x-custom:
+  moment_locale: "en"
+  # Start/Begin workbook button and teacher/student → mentor/fellow (literal and I18nliner hashed keys)
+  "Take the Quiz": "Begin Workbook"
+  "Take the Quiz Again": "Begin Workbook Again"
+  "Resume Quiz": "Resume Workbook"
+  "Take the Survey": "Begin Workbook Survey"
+  "Take the Survey Again": "Begin Workbook Survey Again"
+  "Resume Survey": "Resume Workbook Survey"
+  take_the_quiz_87214d7e: "Begin Workbook"
+  take_the_quiz_again_8ea51a6c: "Begin Workbook Again"
+  resume_quiz_afeceb87: "Resume Workbook"
+  resume_survey_58dce775: "Resume Workbook Survey"
+  take_the_survey_ada59508: "Begin Workbook Survey"
+  take_the_survey_again_24ce22c2: "Begin Workbook Survey Again"
+  # Saved-at message (used by server-side; JS take_quiz bundle uses "en" locale for en-x-custom so blue "Quiz saved" may still show)
+  "Quiz saved at %{t}": "Workbook saved at %{t}"
+  Teacher: Mentor
+  Student: Fellow
+  "teachers": "mentors"
+  "students": "fellows"
+  # Role labels used by Enrollment.readable_type and EnrollmentTypes (everywhere "Teacher"/"Student" appear)
+  enrollment:
+    roles:
+      teacher: Mentor
+      student: Fellow
+  roles:
+    teacher: Mentor
+    teachers: Mentors
+    student: Fellow
+    students: Fellows
+  # Additional teacher/student → mentor/fellow strings (module visibility, wiki, settings, etc.)
+  "Teachers View": "Mentors View"
+  "Students View": "Fellows View"
+  "Message Students Who...": "Message Fellows Who..."
+  application:
+    errors:
+      student_view_unauthorized: "You cannot access this functionality in fellow view."
+  student_view_student_name: "Test Fellow"
+  course:
+    wiki_permissions:
+      only_teachers: "Only Mentors"
+      teachers_students: "Mentor and Fellows"
+  "links.title.student_progress": "See Fellow Progress for this Mentor Material"
+  "links.student_progress": "View Progress"
+  "Launch SpeedGrader Filtered by Student Group": "Launch SpeedGrader Filtered by Fellow Group"
+  "Enable individual learning paths for students based on assessment": "Enable individual learning paths for fellows based on assessment"
+  "Default students to Learning Mastery tab": "Default fellows to Learning Mastery tab"
+  "Restrict students from accessing courses before start date": "Restrict fellows from accessing courses before start date"
+  "Restrict students from viewing future courses in enrollments list": "Restrict fellows from viewing future courses in enrollments list"
+  "Restrict students from accessing courses after end date": "Restrict fellows from accessing courses after end date"
+  "Allow students to download course content and view offline": "Allow fellows to download course content and view offline"
+  "Allow observers to sign-up for appointments when enabled by the teacher": "Allow observers to sign-up for appointments when enabled by the mentor"
+  "Allow gradebook users to view and export student first and last names in separate columns": "Allow gradebook users to view and export fellow first and last names in separate columns"
+  "Restrict students and observers from creating personal access tokens.": "Restrict fellows and observers from creating personal access tokens."
+  "Differentiation Tags allow instructors to organize students by tags for a more personalized learning experience.": "Differentiation Tags allow instructors to organize fellows by tags for a more personalized learning experience."
+  "Students can see originality score": "Fellows can see originality score"
+  "Hours (from due date) before students are alerted": "Hours (from due date) before fellows are alerted"
+  "If the wrong separator is used (e.g., 1,5 instead of 1.5), student answers might be marked incorrect.": "If the wrong separator is used (e.g., 1,5 instead of 1.5), fellow answers might be marked incorrect."
+  "This assignment is in a closed grading period for this student": "This assignment is in a closed grading period for this fellow"
+  "This assignment is not applicable to this student": "This assignment is not applicable to this fellow"
+  "Students have already submitted peer reviews, so reviews required and points cannot be changed.": "Fellows have already submitted peer reviews, so reviews required and points cannot be changed."
+  "Students will automatically receive full credit once they take the survey": "Fellows will automatically receive full credit once they take the survey"
+  "Hide from gradebook view and student grades view": "Hide from gradebook view and fellow grades view"
+  "Students cannot view quiz responses after course concludes": "Fellows cannot view fellow workbook responses after course concludes"
+  "Required to view quiz results": "Required to view fellow workbook results"
+  "Grades for %{student}": "Grades for %{student}"
+  "* Some items are hidden from grades view. For more information, contact your teacher.": "* Some items are hidden from grades view. For more information, contact your mentor."
+  "Students can only participate in the course between these dates": "Fellows can only participate in the course between these dates"
+  "No Students have taken the survey yet": "No Fellows have taken the survey yet"
+  "No Students have taken the quiz yet": "No Fellows have taken the fellow workbook yet"
+  "All Students have taken the survey": "All Fellows have taken the survey"
+  "All Students have taken the quiz": "All Fellows have taken the fellow workbook"
+  "Quiz results are protected for this quiz and can be viewed a single time immediately after submission.": "Fellow workbook results are protected and can be viewed a single time immediately after submission."
+  "Quiz results are protected for this quiz and are not visible to students until they have submitted their last attempt.": "Fellow workbook results are protected and are not visible to fellows until they have submitted their last attempt."
+  "Quiz results are protected for this quiz and are not visible to students.": "Fellow workbook results are protected and are not visible to fellows."
+  # Quiz Statistics React page title (scope quiz_statistics)
+  quiz_statistics:
+    title: "Workbooks Statistics"
+  # Quiz show page - Related Items (scoped and unscoped so lookup finds them)
+  quizzes:
+    quizzes:
+      show:
+        "Take the Quiz": "Begin Workbook"
+        "Take the Quiz Again": "Begin Workbook Again"
+        "Resume Quiz": "Resume Workbook"
+        "Take the Survey": "Begin Workbook Survey"
+        "Take the Survey Again": "Begin Workbook Survey Again"
+        "Resume Survey": "Resume Workbook Survey"
+        links:
+          quiz_statistics: Workbooks Statistics
+          moderate_this_quiz: Moderate the Workbooks
+      links:
+        quiz_statistics: Workbooks Statistics
+        moderate_this_quiz: Moderate the Workbooks
+      quiz_show_teacher:
+        quiz_type: Workbooks Type
+      take_quiz:
+        quiz_instructions: Fellow Workbooks Instructions
+        buttons:
+          submit_quiz: Submit your Workbook
+      quiz_submission:
+        labels:
+          quiz_score: Workbooks Score
+          score_for_quiz: Score Of the Attempted Workbook
+      quiz_right_side:
+        "Take the Quiz": "Begin Workbook"
+        "Take the Quiz Again": "Begin Workbook Again"
+        "Resume Quiz": "Resume Workbook"
+      index:
+        page_titles: Fellow Workbooks
+    # JS take_quiz bundle uses scope quizzes.take_quiz for saved_at (frontend may still use "en" locale)
+    take_quiz:
+      saved_at: "Workbook saved at %{t}"
+      saving: "Saving workbook..."
+      saving_not_needed: "No new data to save. Last checked at %{t}"
+      question_answered: Answered
+      question_unanswered: "Haven't answered yet"
+      quiz_instructions: Fellow Workbooks Instructions
+      buttons:
+        submit_quiz: Submit your Workbook
+    quiz:
+      default_title: Unnamed Fellow Workbooks
+      types:
+        quiz: Fellow Workbook
+        survey: Fellow Workbook Survey
+  tabs:
+    files: Artifacts
+    quizzes: Fellow Workbooks
+    modules: Mentor Materials
+    quiz_settings: Fellow Workbook Settings
+  # Breadcrumbs (used in controller add_crumb)
+  crumbs:
+    files: Artifacts
+    quizzes: Fellow Workbooks
+    modules: Mentor Materials
+  # Quizzes index page title (view uses t(:page_titles) in index scope) and quiz types
+  # (index/page_titles and quiz moved into single quizzes block above)
+  # Files index page title
+  files_page_title: Artifacts
+  # Quizzes index page content (JS/handlebars: quizzes_index scope)
+  quizzes_index:
+    headers:
+      assignment_quizzes: Assignment Fellow Workbooks
+      practice_quizzes: Practice Fellow Workbooks
+      surveys: Fellow Workbook Surveys
+    no_surveys: "No fellow workbook surveys found"
+    index_view:
+      search_for_quiz: Search for Fellow Workbook
+      title_add_quiz: Add Fellow Workbook
+      add_quiz: Fellow Workbook
+  links:
+    quiz_statistics: Workbooks Statistics
+    moderate_this_quiz: Moderate the Workbooks
+    see_full_quiz: See Full Fellow Workbook
+    show_student_quiz_results: Show Fellow Workbook Results
+    keep_editing_this_quiz: Keep Editing This Fellow Workbook
+    hide_student_quiz_results: Hide Fellow Workbook Results
+    student_progress: "View Progress"
+    title:
+      student_progress: "See Fellow Progress for this Mentor Material"
+  buttons:
+    unlock_quiz: Let Fellows Take this Fellow Workbook Now
+    lock_quiz: Lock this Fellow Workbook Now
+    submit_quiz: Submit your Workbook
+  titles:
+    course_modules: Mentor Materials
+    add_item_to_module: Add Item to Mentor Material
+    unlock_for_how_long: How long would you like to unlock the fellow workbook for?
+  # Modules index page: headings and all visible "Modules" / "Module" strings
+  headings:
+    course_modules: Mentor Materials
+  Modules: Mentor Materials
+  "Modules Settings": "Mentor Materials Settings"
+  "Add Module": "Add Mentor Material"
+  "Collapse All Modules": "Collapse All Mentor Materials"
+  Module: "Mentor Material"
+  "All Modules": "All Mentor Materials"
+  "Selected module will be visible to teachers": "Selected mentor material will be visible to mentors"
+  "Selected module will be visible to students": "Selected mentor material will be visible to fellows"
+  help:
+    no_modules: "No mentor materials have been defined for this course."
+  # Module dialogs and messages (context-modules, publish, move, relock, sequence)
+  "Add Item to Module": "Add Item to Mentor Material"
+  "Publishing module": "Publishing mentor material"
+  "Publishing module and items": "Publishing mentor material and items"
+  "Module published": "Mentor material published"
+  "Module and items published": "Mentor material and items published"
+  "Unpublishing module": "Unpublishing mentor material"
+  "Unpublishing module and items": "Unpublishing mentor material and items"
+  "Module unpublished": "Mentor material unpublished"
+  "Module and items unpublished": "Mentor material and items unpublished"
+  "Some module items could not be published": "Some mentor material items could not be published"
+  "All module items loaded": "All mentor material items loaded"
+  "Duplicating Module, this may take some time": "Duplicating Mentor Material, this may take some time"
+  "Error rendering duplicated module": "Error rendering duplicated mentor material"
+  "Error duplicating module": "Error duplicating mentor material"
+  "Module %{module_name} was successfully deleted.": "Mentor material %{module_name} was successfully deleted."
+  "Module item %{module_item_name} was successfully removed.": "Mentor material item %{module_item_name} was successfully removed."
+  "Move Module": "Move Mentor Material"
+  "Move Module Item": "Move Mentor Material Item"
+  "Cannot set the teacher view module": "Cannot set the mentor view mentor material"
+  "Cannot set the student view module": "Cannot set the fellow view mentor material"
+  "Create a new Module": "Create a new Mentor Material"
+  "Context Modules Error Page": "Mentor Materials Error Page"
+  "Module - First to Last": "Mentor Material - First to Last"
+  "Module - Last to First": "Mentor Material - Last to First"
+  "Select a Module (optional)": "Select a Mentor Material (optional)"
+  "An error occurred while fetching course modules.": "An error occurred while fetching course mentor materials."
+  "Course Modules": "Mentor Materials"
+  "Failed loading module items": "Failed loading mentor material items"
+  "Publish module and all items": "Publish mentor material and all items"
+  "Publish module only": "Publish mentor material only"
+  "Unpublish module and all items": "Unpublish mentor material and all items"
+  "Unpublish module only": "Unpublish mentor material only"
+  "Modules updated": "Mentor Materials updated"
+  "Modules have been updated to their current status.": "Mentor Materials have been updated to their current status."
+  "Publishing modules has started.": "Publishing mentor materials has started."
+  "No Module Assigned": "No Mentor Material Assigned"
+  "Error updating \"%{moduleItemName}\"": "Error updating \"%{moduleItemName}\""
+  "%{moduleName} module publish options, %{publishedStatus}": "%{moduleName} mentor material publish options, %{publishedStatus}"
+  relock_modules: "Re-Lock Mentor Materials"
+  prev_module: "Previous Mentor Material:"
+  prev_module_desc: "Previous Mentor Material: *module*"
+  prev_module_item_desc: "Previous: *item*"
+  next_module: "Next Mentor Material:"
+  next_module_desc: "Next Mentor Material: *module*"
+  "Previous Module/Item": "Previous Mentor Material/Item"
+  "Next Module/Item": "Next Mentor Material/Item"
+  "Move Module/Item": "Move Mentor Material/Item"
+  "Edit Module/Item": "Edit Mentor Material/Item"
+  "Delete Current Module/Item": "Delete Current Mentor Material/Item"
+  "New Module": "New Mentor Material"
+  # Files index page: visible "Files" in React/JS (heading, title, aria-labels)
+  Files: Artifacts
+  "All My Files": "All My Artifacts"
+  my_files: "My Artifacts"
+  "File List": "Artifact List"
+  # Files v2 page (course/user Files → Artifacts): heading, search bar, buttons
+  "Search files": "Search Artifacts"
+  "Search files...": "Search Artifacts..."
+  "Search for files": "Search for Artifacts"
+  "Switch to Old Files Page": "Switch to Old Artifacts Page"
+  "Error switching to Old Files Page.": "Error switching to Old Artifacts Page."
+  # files_v2 React scope (course/user Files page)
+  files_v2:
+    "Files": "Artifacts"
+    "All My Files": "All My Artifacts"
+    "Search files": "Search Artifacts"
+    "Search files...": "Search Artifacts..."
+    "Search for files": "Search for Artifacts"
+    "Switch to Old Files Page": "Switch to Old Artifacts Page"
+    "Error switching to Old Files Page.": "Error switching to Old Artifacts Page."
+  # Quiz type variations (render_quiz_type helper + model readable_type)
+  "Practice Quiz": "Practice Fellow Workbook"
+  "Graded Quiz": "Graded Fellow Workbook"
+  "Graded Survey": "Graded Fellow Workbook Survey"
+  "Ungraded Survey": "Fellow Workbook Survey"
+  # Assignment edit: quiz type dropdown and options
+  assignment_quiz_type:
+    quiz_type: "Workbooks Type"
+    quiz_type_locked_tooltip: "Fellow Workbook Type can only be set when creating a new assignment"
+    quiz_type_locked_after_save_tooltip: "After saving these settings, the fellow workbook type is locked and cannot be changed."
+    quiz_type_options:
+      graded_quiz: "Graded Fellow Workbook"
+      graded_survey: "Graded Fellow Workbook Survey"
+      ungraded_survey: "Fellow Workbook Survey"
+      practice_quiz: "Practice Fellow Workbook"
+  # Quizzes index: no surveys message (handlebars no_surveys)
+  no_surveys: "No fellow workbook surveys found"
+  # Labels (before_label helper uses labels.*)
+  labels:
+    quiz: Fellow Workbook
+    quiz_engine: Fellow Workbook Engine
+    quiz_name: Fellow Workbook Name
+    quiz_type: Workbooks Type
+    quiz_group: Group
+    quiz_instructions: Fellow Workbooks Instructions
+    score_for_quiz: Score Of the Attempted Workbook
+    quiz_score: Workbooks Score
+  # Module / select content dialog
+  quiz_item: Fellow Workbook
+  create_quiz_notice: 'Select the fellow workbook you want to associate with this *module*, or add a new one by selecting "Create Fellow Workbook".'
+  quiz_select_label_create: 'Select the fellow workbook you want to associate, or add a new one by selecting "Create Fellow Workbook".'
+  create_quiz_option: "[ Create Fellow Workbook ]"
+  classic_quiz_identifier: "(classic)"
+  # Regraded messages (plural: one / other)
+  quiz_regraded_your_score_affected:
+    one: This fellow workbook has been regraded; your score was affected.
+    other: "This fellow workbook has been regraded; your new score reflects %{count} questions that were affected."
+  quiz_regraded_your_score_not_affected: This fellow workbook has been regraded; your score was not affected.
+  # Account settings
+  "Quiz IP Address Filters": Fellow Workbook IP Address Filters
+  # Content export
+  Build quiz: Build Fellow Workbook
+  New Quizzes: New Fellow Workbooks
+  Classic Quizzes: Classic Fellow Workbooks
+  "The original quizzes interface": The original fellow workbooks interface
+  # What are Quiz IP Filters? (help text)
+  "What are Quiz IP Filters?": What are Fellow Workbook IP Filters?
+  # Frontend (JS/JSx) strings and quizzes index handlebars
+  Quiz: Fellow Workbook
+  Quizzes: Fellow Workbooks
+  Surveys: "Fellow Workbook Surveys"
+  "Add Quiz": "Add Fellow Workbook"
+  "Create Quiz": "Create Fellow Workbook"
+  "Quiz/Survey": "Fellow Workbook/Survey"
+  "New Quizzes/Surveys": "New Fellow Workbooks/Surveys"
+  "Quiz Settings": "Fellow Workbook Settings"
+  "Reset quiz engine choice": "Reset fellow workbook engine choice"
+  "Manage Question Banks": "Manage Question Banks"
+  "Publish Multiple Quizzes": "Publish Multiple Fellow Workbooks"
+  "Search for Quiz": "Search for Fellow Workbook"
+  "Assignment Quizzes": "Assignment Fellow Workbooks"
+  "Practice Quizzes": "Practice Fellow Workbooks"
+  "Quiz, %{itemTitle}": "Fellow Workbook, %{itemTitle}"
+  "New Quiz": New Fellow Workbook
+  "%{name} (Quiz)": "%{name} (Fellow Workbook)"
+  quiz_summary: Fellow Workbook Summary
+  "Choose a Quiz Engine": Choose a Fellow Workbook Engine
+  "Select a quiz engine": Select a fellow workbook engine
+  "Currently, Surveys are available through Classic Quizzes.": Currently, Surveys are available through Classic Fellow Workbooks.
+  "Canvas now has two quiz engines. Please choose which": "Canvas now has two fellow workbook engines. Please choose which"
+  "Quiz Question": Fellow Workbook Question
+  page_blurred: Stopped viewing the Canvas fellow workbook-taking page...
+  "Edit Quiz": "Edit Fellow Workbook"
+  "Online quiz": "Online fellow workbook"
+  "This quiz needs review": "This fellow workbook needs review"
+  "Quiz Submission": "Fellow Workbook Submission"
+  "Mastery score reflects the most recent graded assignment or quiz.": "Mastery score reflects the most recent graded assignment or fellow workbook."
+  "Fun quiz": "Fellow workbook"
+  "Quiz Title": "Fellow Workbooks Title"
+  "Quiz Instructions": "Fellow Workbooks Instructions"
+  "Quiz Type": "Workbooks Type"
+  "Quiz Score": "Workbooks Score"
+  "Score for this quiz": "Score Of the Attempted Workbook"
+  "Quiz Score to Keep": "Fellow Workbooks Score to Keep"
+  "Quiz Restrictions": "Fellow Workbooks Restrictions"
+  "Let Students See Their Quiz Responses (Incorrect Questions Will Be Marked in Student Feedback)": "Let Fellows See Their Fellow Workbook Responses (Incorrect Questions Will Be Marked in Fellow Feedback)"
+  "Let Students See The Correct Answers": "Let Fellows See The Correct Fellow Workbook Answers"
+  "Notify users this quiz has changed": "Notify users this fellow workbook has changed"
+  # API scope labels (api_scope_mapper)
+  "Course Quiz Extensions": "Course Fellow Workbook Extensions"
+  "Quiz Assignment Overrides": "Fellow Workbook Assignment Overrides"
+  "Quiz Extensions": "Fellow Workbook Extensions"
+  "Quiz IP Filters": "Fellow Workbook IP Filters"
+  "Quiz Question Groups": "Fellow Workbook Question Groups"
+  "Quiz Questions": "Fellow Workbook Questions"
+  "Quiz Reports": "Fellow Workbook Reports"
+  "Quiz Statistics": "Workbooks Statistics"
+  "Quiz Submission Events": "Fellow Workbook Submission Events"
+  "Quiz Submission Files": "Fellow Workbook Submission Artifacts"
+  "Quiz Submission Questions": "Fellow Workbook Submission Questions"
+  "Quiz Submission User List": "Fellow Workbook Submission User List"
+  "Quiz Submissions": "Fellow Workbook Submissions"
+  # Files wording in shared UI
+  "Uploading Files": "Uploading Artifacts"
+  "Resubmit All Files": "Resubmit All Artifacts"
+  modules: Mentor Materials
+  group:
+    tabs:
+      files: Artifacts
+  # Course Home welcome page (used by config/initializers/course_welcome_home.rb)
+  course_welcome_home_page_title: "Welcome"
+  course_welcome_home_page_body: |
+    <div class="ic-welcome-page" style="max-width: 720px; margin: 0 auto;">
+      <h1 style="margin-bottom: 0.5rem;">Welcome</h1>
+      <p style="font-size: 1.1rem; color: #4a5568;">This is your course home. Start here to find everything you need.</p>
+      <hr style="margin: 1.5rem 0; border: 0; border-top: 1px solid #e2e8f0;" />
+      <h2 style="margin-top: 1.5rem;">Get started</h2>
+      <ul style="line-height: 1.8;">
+        <li><strong>Mentor Materials</strong> — Your learning units and materials (course left nav).</li>
+        <li><strong>Fellow Workbooks</strong> — Quizzes and practice (Fellow Workbooks in the nav).</li>
+        <li><strong>Artifacts</strong> — Course files and uploads (Artifacts in the nav).</li>
+      </ul>
+      <p>Use the course navigation on the left to open the syllabus, assignments, and grades.</p>
+    </div>

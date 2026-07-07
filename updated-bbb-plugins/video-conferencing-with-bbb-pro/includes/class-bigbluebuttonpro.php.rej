@@ -1,0 +1,10 @@
+--- includes/class-bigbluebuttonpro.php
++++ includes/class-bigbluebuttonpro.php
+@@ -189,6 +189,7 @@ class Bigbluebuttonpro {
+ 		$this->loader->add_action( 'admin_init', $plugin_admin, 'add_moderator_role' );
++		$this->loader->add_action( 'admin_init', $plugin_admin, 'bbb_recordings_diagnostic' );
+ 
+ 		// Schedule the Cron for weekly
+ 
+ 
+ 
